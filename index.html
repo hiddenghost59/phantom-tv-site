@@ -150,6 +150,7 @@
 </header>
 
 <nav>
+  <a href="#news" data-i18n="nav-news" style="color:var(--blue);font-weight:700;">Nouveautés 2.0</a>
   <a href="#features" data-i18n="nav-features">Fonctionnalités</a>
   <a href="#downloader">Téléchargements</a>
   <a href="#radio">Radio</a>
@@ -201,6 +202,20 @@
   <p data-i18n="intro-p1"></p>
   <p data-i18n="intro-p2"></p>
 </div>
+
+<!-- Nouveautés 2.0 -->
+<section class="section" id="news">
+  <h3 data-i18n="news-title"></h3>
+  <p class="subtitle" style="text-align:center;color:var(--text-dim);font-size:14px;margin:-18px auto 28px;max-width:640px;" data-i18n="news-sub"></p>
+  <div class="grid">
+    <div class="card"><div class="icon">🎨</div><h4 data-i18n="news-c1-title"></h4><p data-i18n="news-c1-body"></p></div>
+    <div class="card"><div class="icon">🏠</div><h4 data-i18n="news-c2-title"></h4><p data-i18n="news-c2-body"></p></div>
+    <div class="card"><div class="icon">📺</div><h4 data-i18n="news-c3-title"></h4><p data-i18n="news-c3-body"></p></div>
+    <div class="card"><div class="icon">👤</div><h4 data-i18n="news-c4-title"></h4><p data-i18n="news-c4-body"></p></div>
+    <div class="card"><div class="icon">📅</div><h4 data-i18n="news-c5-title"></h4><p data-i18n="news-c5-body"></p></div>
+    <div class="card"><div class="icon">✉️</div><h4 data-i18n="news-c6-title"></h4><p data-i18n="news-c6-body"></p></div>
+  </div>
+</section>
 
 <!-- Fonctionnalités -->
 <section class="section" id="features">
@@ -266,13 +281,13 @@
       <p data-i18n="fire-warn-body"></p>
     </div>
     <p class="downloader-alt">
-      <span data-i18n="fire-alt"></span> <a href="https://github.com/phantom-tv-releases/phantom-tv-releases_public/releases/download/1.0.0%2B60/phantomTV60.apk" target="_blank" data-i18n="fire-alt-link"></a>
+      <span data-i18n="fire-alt"></span> <a href="https://github.com/phantom-tv-releases/phantom-tv-releases_public/releases/download/2.0.2%2B65/phantomTV65.apk" target="_blank" data-i18n="fire-alt-link"></a>
     </p>
     <p class="downloader-alt" style="margin-top:8px;">
       <span data-i18n="dl-apkpure">📦 Aussi disponible sur</span> <a href="https://apkpure.com/phantom-tv/com.phantomtv.app" target="_blank">APKPure</a>
     </p>
     <p class="downloader-alt" style="margin-top:8px;">
-      🖥️ <a href="https://github.com/phantom-tv-releases/phantom-tv-releases_public/releases/download/windows-1.0.0%2B60/PhantomTV_Setup.exe" target="_blank" data-i18n="dl-windows">Télécharger pour Windows</a> <span data-i18n="dl-windows-sub">(installeur .exe)</span>
+      🖥️ <a href="https://github.com/phantom-tv-releases/phantom-tv-releases_public/releases/download/windows-2.0.2%2B65/PhantomTV_Setup.exe" target="_blank" data-i18n="dl-windows">Télécharger pour Windows</a> <span data-i18n="dl-windows-sub">(installeur .exe)</span>
     </p>
     <p class="downloader-alt" style="margin-top:8px;background:rgba(245,158,11,0.08);border:1px solid rgba(245,158,11,0.25);border-radius:10px;padding:12px;text-align:left;">
         ⚠️ <strong style="color:#F59E0B;" data-i18n="dl-defender-title">Windows Defender peut afficher un avertissement</strong><br>
@@ -642,6 +657,21 @@ const translations = {
     'cgv-10-title': '10. Loi applicable',
     'cgv-10-body': 'Les présentes CGV sont soumises au droit français. En cas de litige, les tribunaux français seront compétents.',
     'footer-rights': 'Tous droits réservés',
+    'nav-news': 'Nouveautés 2.0',
+    'news-title': '🎉 Nouveautés de Phantom TV 2.0',
+    'news-sub': 'Une toute nouvelle interface, plus claire et plus moderne, sur Android, Windows et Firestick.',
+    'news-c1-title': 'Nouveau design bleu',
+    'news-c1-body': 'Une interface repensée aux couleurs de Phantom TV, plus lisible et plus moderne.',
+    'news-c2-title': 'Nouvel accueil',
+    'news-c2-body': 'Menus déroulants, films récents qui défilent en fond, horloge et accès rapide à tout.',
+    'news-c3-title': 'Live TV, Films et Séries',
+    'news-c3-body': 'Les écrans principaux ont été entièrement repensés pour naviguer plus vite.',
+    'news-c4-title': 'Nouvelle page des profils',
+    'news-c4-body': 'Choisissez et gérez vos profils dans une page plus claire, avec confirmation avant de quitter.',
+    'news-c5-title': 'Mon abonnement',
+    'news-c5-body': 'Consultez directement dans l\'application la date de fin de votre abonnement IPTV (profils Xtream Codes).',
+    'news-c6-title': 'Support par e-mail',
+    'news-c6-body': 'La messagerie instantanée est remplacée par un contact simple par e-mail : contact.phantomtv@proton.me',
   },
   en: {
     'header-badge': 'Media Player',
@@ -772,6 +802,21 @@ const translations = {
     'cgv-10-title': '10. Applicable law',
     'cgv-10-body': 'These Terms and Conditions are governed by French law. In the event of a dispute, French courts shall have jurisdiction.',
     'footer-rights': 'All rights reserved',
+    'nav-news': 'What\'s new in 2.0',
+    'news-title': '🎉 What\'s new in Phantom TV 2.0',
+    'news-sub': 'A brand new, cleaner and more modern interface on Android, Windows and Firestick.',
+    'news-c1-title': 'New blue design',
+    'news-c1-body': 'A redesigned interface in Phantom TV colours, clearer and more modern.',
+    'news-c2-title': 'New home screen',
+    'news-c2-body': 'Dropdown menus, latest movies rotating in the background, clock and quick access to everything.',
+    'news-c3-title': 'Live TV, Movies and Series',
+    'news-c3-body': 'The main screens have been completely redesigned for faster browsing.',
+    'news-c4-title': 'New profiles page',
+    'news-c4-body': 'Choose and manage your profiles on a clearer page, with a confirmation before exiting.',
+    'news-c5-title': 'My subscription',
+    'news-c5-body': 'See directly in the app when your IPTV subscription ends (Xtream Codes profiles).',
+    'news-c6-title': 'Support by email',
+    'news-c6-body': 'Instant messaging is replaced by simple email contact: contact.phantomtv@proton.me',
   },
   de: {
     'header-badge': 'Media Player',
@@ -902,6 +947,21 @@ const translations = {
     'cgv-10-title': '10. Anwendbares Recht',
     'cgv-10-body': 'Diese Allgemeinen Geschäftsbedingungen unterliegen französischem Recht. Bei Streitigkeiten sind die französischen Gerichte zuständig.',
     'footer-rights': 'Alle Rechte vorbehalten',
+    'nav-news': 'Neu in 2.0',
+    'news-title': '🎉 Neu in Phantom TV 2.0',
+    'news-sub': 'Eine völlig neue, klarere und modernere Oberfläche auf Android, Windows und Firestick.',
+    'news-c1-title': 'Neues blaues Design',
+    'news-c1-body': 'Eine neu gestaltete Oberfläche in den Farben von Phantom TV, klarer und moderner.',
+    'news-c2-title': 'Neuer Startbildschirm',
+    'news-c2-body': 'Aufklappmenüs, neueste Filme im Hintergrund, Uhr und schneller Zugriff auf alles.',
+    'news-c3-title': 'Live TV, Filme und Serien',
+    'news-c3-body': 'Die Hauptbereiche wurden komplett neu gestaltet, damit Sie schneller navigieren.',
+    'news-c4-title': 'Neue Profilseite',
+    'news-c4-body': 'Wählen und verwalten Sie Ihre Profile auf einer klareren Seite, mit Bestätigung vor dem Beenden.',
+    'news-c5-title': 'Mein Abo',
+    'news-c5-body': 'Sehen Sie direkt in der App, wann Ihr IPTV-Abo endet (Xtream-Codes-Profile).',
+    'news-c6-title': 'Support per E-Mail',
+    'news-c6-body': 'Der Instant-Messenger wurde durch einfachen E-Mail-Kontakt ersetzt: contact.phantomtv@proton.me',
   },
   es: {
     'header-badge': 'Reproductor Multimedia',
@@ -1032,6 +1092,21 @@ const translations = {
     'cgv-10-title': '10. Ley aplicable',
     'cgv-10-body': 'Las presentes Condiciones Generales de Venta están sujetas al derecho francés. En caso de litigio, los tribunales franceses serán competentes.',
     'footer-rights': 'Todos los derechos reservados',
+    'nav-news': 'Novedades 2.0',
+    'news-title': '🎉 Novedades de Phantom TV 2.0',
+    'news-sub': 'Una interfaz totalmente nueva, más clara y moderna, en Android, Windows y Firestick.',
+    'news-c1-title': 'Nuevo diseño azul',
+    'news-c1-body': 'Una interfaz rediseñada con los colores de Phantom TV, más clara y moderna.',
+    'news-c2-title': 'Nueva pantalla de inicio',
+    'news-c2-body': 'Menús desplegables, películas recientes de fondo, reloj y acceso rápido a todo.',
+    'news-c3-title': 'TV en vivo, Películas y Series',
+    'news-c3-body': 'Las pantallas principales se han rediseñado por completo para navegar más rápido.',
+    'news-c4-title': 'Nueva página de perfiles',
+    'news-c4-body': 'Elija y gestione sus perfiles en una página más clara, con confirmación antes de salir.',
+    'news-c5-title': 'Mi suscripción',
+    'news-c5-body': 'Consulte en la propia aplicación cuándo termina su suscripción IPTV (perfiles Xtream Codes).',
+    'news-c6-title': 'Soporte por correo',
+    'news-c6-body': 'La mensajería instantánea se sustituye por un simple contacto por correo: contact.phantomtv@proton.me',
   }
 };
 
